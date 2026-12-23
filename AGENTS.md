@@ -11,7 +11,7 @@
 
 ## 项目范围
 
-- 本地目录：`D:\project\yxhelper-portal`
+- 仓库：[yao-Hub/yxhelper-portal](https://github.com/yao-Hub/yxhelper-portal)
 - 技术形态：单页静态官网，生产目录 `/var/www/yxhelper-portal`
 - 生产地址：`https://yxhelper.com/`
 - 官网只展示当前在线版本和可下载附件，不提供管理后台入口。
