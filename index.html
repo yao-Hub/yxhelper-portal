@@ -108,6 +108,7 @@
         margin: 0;
         color: #94a3b8;
         line-height: 1.6;
+        white-space: pre-line;
       }
 
       .product-actions {
@@ -141,6 +142,16 @@
         font-size: 13px;
         font-weight: 700;
         white-space: nowrap;
+      }
+
+      .package-type {
+        padding: 3px 7px;
+        border-radius: 6px;
+        color: #7dd3fc;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        background: rgba(56, 189, 248, 0.12);
       }
 
       .version {
@@ -240,6 +251,11 @@
               link.href = attachment.downloadUrl
               link.download = attachment.fileName || ''
               link.append(element('span', 'platform', attachment.platform))
+              if (attachment.packageType && attachment.packageType !== 'default') {
+                link.append(
+                  element('span', 'package-type', attachment.packageType.toUpperCase())
+                )
+              }
               if (attachment.version) {
                 link.append(element('span', 'version', `v${attachment.version}`))
               }
